@@ -100,7 +100,7 @@ export const main = sdk.setupMain(async ({ effects }) => {
       },
       ready: {
         display: i18n('Web Interface'),
-        gracePeriod: 180000,
+        gracePeriod: 600000,
         fn: () =>
           sdk.healthCheck.runHealthScript(
             [
@@ -109,6 +109,8 @@ export const main = sdk.setupMain(async ({ effects }) => {
               '--silent',
               '--max-time',
               '8',
+              '--header',
+              'Host: ' + url.split('/')[2],
               'http://127.0.0.1:' + uiPort + '/health',
             ],
             app,
