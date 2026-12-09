@@ -15,7 +15,7 @@ export const manifest = setupManifest({
     'snipe-it': {
       source: {
         dockerTag:
-          'snipe/snipe-it:v8.8.4@sha256:8fb651d27d075441b6201a06d0b44bfb30d48e9149b64d1ebd92ab8c5159b4bb',
+          'snipe/snipe-it:v8.8.6@sha256:9a97631866cf9afb08c041a50d9ec3b6e3fd9f369959a9f6bba3cf08931de889',
       },
       arch: ['x86_64', 'aarch64'],
     },
